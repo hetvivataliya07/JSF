@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="u" onkeyup="myFun()"/>
+    <label id="msg" style="visibility: hidden; color: red;"></label>
+    <script>
+        function myFun()
+        {
+            let val = document.getElementById('u').value;
+            let pattern = /^([a-zA-Z0-9\.-]+)@([a-zA-Z0-9]{5,6})\.([a-zA-Z]{2,3})([a-zA-Z]{2,3})?$/;
+            if (pattern.test(val))
+            {
+                document.getElementById('msg').innerHTML = 'Valid';
+                document.getElementById('msg').style.color = 'green';
+                document.getElementById('msg').style.visibility = 'visible';
+            }
+            else
+            {
+                document.getElementById('msg').innerHTML = 'In-Valid';
+                document.getElementById('msg').style.color = 'red';
+                document.getElementById('msg').style.visibility = 'visible';
+            }
+        }
+    </script>
+</body>
+</html>

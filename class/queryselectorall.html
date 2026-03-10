@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            border: solid 2px;
+            display: flex;
+            background-color: aqua;
+        }
+        /* .clicked{
+            background-color: darksalmon;
+        } */
+    </style>
+</head>
+<body>
+    <div class="div">1</div><br>
+    <div class="div">2</div><br>
+    <div class="div">3</div><br>
+    <script>
+        function makeColor()
+        {
+            let r = Math.floor(Math.random()*256);
+            let g = Math.floor(Math.random()*256);
+            let b = Math.floor(Math.random()*256);
+            let a = Math.random().toFixed(2);
+            return `rgba(${r},${g},${b},${a})`;
+        }
+         let a1 = document.querySelectorAll('.div');
+        setTimeout(() => {
+            a1.forEach(i => {
+                i.style.backgroundColor = makeColor();
+            });
+        }, 3000);
+        setTimeout(() => {
+            location.reload();
+        }, 5000);
+    </script>
+</body>
+</html>

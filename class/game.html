@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+        }
+        button{
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        .hidden{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Press the button</h1>
+    <p>Click the button until 5 secound</p>
+    <button id="startGame" onclick="startGame()">Start Game</button>
+    <button id="clickMe" onclick="updateScore()" class="hidden">Click me!!!</button>
+    <p id="score">Your Score is : 0</p>
+    <script>
+        let score=0;
+        let isPlaying=false;
+        function startGame()
+        {
+            score=0;
+            isPlaying=true;
+            document.getElementById('score').value=score;
+            document.getElementById('startGame').classList.add('hidden');
+            document.getElementById('clickMe').classList.remove('hidden');
+            setTimeout(()=>{
+                isPlaying=false;
+                document.getElementById('startGame').classList.remove('hidden');
+                document.getElementById('clickMe').classList.add('hidden');
+                alert('Your game is over!!')
+            },5000)
+        }
+        function updateScore()
+        {
+            if(isPlaying)
+            {
+                score++;
+                document.getElementById('score').innerHTML=score;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="h">Darshan University</h1>
+    <button onclick="abc()">Click</button>
+    <script>
+        function abc()
+        {
+            let name = "Darshan University,Rajkot";
+            document.getElementById('h').textContent = name;
+            document.getElementById('h').style.color = "deeppink";
+        }
+
+    </script>
+</body>
+</html>

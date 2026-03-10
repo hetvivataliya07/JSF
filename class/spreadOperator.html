@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function spreadOp(name,...args) 
+        {
+            sum = 0;
+            for(i in args)
+            {
+                sum += args[i];
+            }
+            document.write(`Your Name is ${name} and Your total is ${sum}` + "<br>");   
+        }
+        let arr1 = [10,20,40];
+        spreadOp("ABC",...arr1);
+        let arr2 = arr1;
+        arr1.push(50);
+        console.log(arr2);
+    </script>
+</body>
+</html>

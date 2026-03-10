@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            width: 300px;
+            height: 300px;
+            background-color: cornflowerblue;
+            color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 20px;
+            border: solid 2px;
+            font-size: 30px;
+        }
+        #msg{
+            margin-top: 20px;
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" 
+    onclick="clickFunction()"
+    ondblclick="dblFunction()"
+    oncontextmenu="contextFunction()"
+    onmouseup="upFunction()">Mouse Event</div>
+    <div id="msg"></div>
+    <script>
+        let box = document.getElementById('box');
+        let msg = document.getElementById('msg');
+        function clickFunction() 
+        {
+            box.style.backgroundColor = "pink";
+            msg.textContent = "Clicked!!!";    
+        }
+        function dblFunction() 
+        { 
+            box.style.backgroundColor = "blue";
+            msg.textContent = "Double Clicked!!!";    
+        }
+        function contextFunction() 
+        {
+            box.style.backgroundColor = "green";
+            msg.textContent = "Right Clicked!!!";    
+        }
+        function upFunction() 
+        {
+            box.style.backgroundColor = "yellow";
+            msg.textContent = "up Event!!!";    
+        }
+    </script>
+</body>
+</html>

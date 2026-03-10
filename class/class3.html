@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border: 2px solid darkblue;
+            width: 250px;
+            border-radius: 5px;
+            background-color: black;
+        }
+        .disp-button{
+            justify-content: center;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        #display{
+            margin: 2;
+            height: 60px;
+            width: 60px;
+            background-color: white;
+            border-radius: 50%;
+        }
+        .disp{
+            color: darkblue;
+            background-color: lightcyan;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <input type="text" id="disp" readonly>
+        <div class="disp-button">
+            <button id="display"  onclick="currentDisplay = currentDisplay+'+';
+                document.getElementById('disp').value=currentDisplay;">+</button>
+            <button id="display" onclick="currentDisplay = currentDisplay+'1';
+                document.getElementById('disp').value=currentDisplay;">1</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'2';
+                document.getElementById('disp').value=currentDisplay;">2</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'3';
+                document.getElementById('disp').value=currentDisplay;">3</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'-';
+                document.getElementById('disp').value=currentDisplay;">-</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'4';
+                document.getElementById('disp').value=currentDisplay;">4</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'5';
+                document.getElementById('disp').value=currentDisplay;">5</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'6';
+                document.getElementById('disp').value=currentDisplay;">6</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'*';
+                document.getElementById('disp').value=currentDisplay;">*</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'7';
+                document.getElementById('disp').value=currentDisplay;">7</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'8';
+                document.getElementById('disp').value=currentDisplay;">8</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'9';
+                document.getElementById('disp').value=currentDisplay;">9</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'/';
+                document.getElementById('disp').value=currentDisplay;">/</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'0';
+                document.getElementById('disp').value=currentDisplay;">0</button>
+            <button id="display"  onclick="currentDisplay = currentDisplay+'.';
+                document.getElementById('disp').value=currentDisplay;">.</button>
+            <button id="display" onclick="currentDisplay = eval(currentDisplay);
+                document.getElementById('disp').value = currentDisplay;">=</button>
+            <button id="display" onclick="currentDisplay='';
+                document.getElementById('disp').value = currentDisplay;">C</button>
+        </div>
+    </div>
+    <script>
+        let currentDisplay = "";
+        document.getElementById('disp').value = currentDisplay;
+    </script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 100px;
+            border: solid 2px;
+            display: flex;
+            background-color: aqua;
+        }
+        .clicked{
+            background-color: darksalmon;
+        }
+    </style>
+</head>
+<body>
+    <div class="div">1</div><br>
+    <div class="div">2</div><br>
+    <div class="div">3</div><br>
+    <script>
+        let a = document.querySelector('.div');
+        setTimeout(() => {
+            a.classList.add("clicked");
+        }, 3000);
+    </script>
+</body>
+</html>

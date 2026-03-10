@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Hetvi</p><br>
+    <p>Riddhi</p><br>
+    <p>Mudra</p><br>
+    <script>
+        function makeColor()
+        {
+            let r = Math.floor(Math.random()*256);
+            let g = Math.floor(Math.random()*256);
+            let b = Math.floor(Math.random()*256);
+            let a = Math.random().toFixed(2);
+            return `rgba(${r},${g},${b},${a})`;
+        }
+        let a = document.getElementsByTagName('p');
+        for (let i = 0; i < a.length; i++) 
+        {
+            a[i].style.backgroundColor = makeColor();    
+        }
+    </script>
+</body>
+</html>

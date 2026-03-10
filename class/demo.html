@@ -1,0 +1,55 @@
+<html>
+<head>
+    <title>Demo</title>
+    <style>
+        body{
+            display: flex;
+            background-color: lightcoral;
+            justify-content: center;
+            height: 50%;
+            margin: 10%;
+        }
+        .container{
+            text-align: center;
+            background-color: lightblue;
+            padding: 40px;
+            max-width: 400px;
+            border-radius: 8px;
+            flex-direction: column;
+            display: flex;
+        }
+        h2{
+            font-size: 24px;
+            color: darkorange;
+        }
+        button:hover{
+            background-color:#2282a1;
+            color: white;
+        }
+        .pwd-box{
+            color: crimson;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Random Password Generator</h2>
+        <button onclick="pwdGen()">Make Password</button>
+        <textarea readonly id="pwd" class="pwd-box"></textarea>
+    </div>
+    <script>
+        function pwdGen()
+        {
+            const pwdLength = 12;
+            const pwdChar = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789#@$^&*";
+            let pwd = "";
+            for (let i = 0; i < pwdLength; i++) 
+            {
+                const randomIndex = Math.floor(Math.random() * pwdChar.length);
+                pwd += pwdChar[randomIndex];
+            }
+            document.getElementById('pwd').value = pwd;
+        }
+    </script>
+</body>
+</html>
